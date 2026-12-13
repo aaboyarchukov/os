@@ -18,3 +18,7 @@ tokenizer_test
 *.o
 *.d
 .clang*
+
+# Local Codex context
+/.codex/
+/HANDOFF.md
